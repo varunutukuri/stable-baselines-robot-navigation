@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# venvs
+.venv/
+venv/
+.env
+*.env
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and cache
+*.log
+*.out
+*.err
+.cache/
+
+# Artifacts and models
+*.npy
+*.npz
+*.h5
+*.pth
+*.pt
+*.png
+*.pdf
+runs/
+artifacts/
+outputs/
+models/
+plots/
+
+
